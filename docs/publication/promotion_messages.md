@@ -57,7 +57,7 @@ L'application : https://play.google.com/store/apps/details?id=fr.icareetdedale.l
 Sa présentation : https://icareetdedale.fr/ludus-latinus/
 
 Bien cordialement,
-Cédric Monna
+Cédric
 Icare & Dédale
 
 ---
@@ -97,3 +97,40 @@ Je ne suis pas professeur de lettres classiques, et c'est justement pour cela qu
 https://play.google.com/store/apps/details?id=fr.icareetdedale.luduslatinus
 
 Merci de votre lecture.
+
+---
+
+## 5. Destinataires (relevés le 02/12/2026 sur les sites des associations)
+
+Adresses génériques des associations uniquement ; à vérifier si un mail revient en erreur.
+
+### Priorité 1
+- ARTELA, Toulouse (l'académie de Cédric) : artela.cnarela@gmail.com, Facebook https://www.facebook.com/artela.cnarela
+- CNARELA, national : pas d'adresse générique ; page Facebook https://www.facebook.com/cnarela/ (message privé), formulaire https://cnarela.wixsite.com/cnarela/contacts
+- Arrête ton char (collectif national) : formulaire https://www.arretetonchar.fr/nous-ecrire/ (objet « Ressource »), Facebook https://www.facebook.com/collectif.lca
+
+### ARELA des autres académies (même mail, une adresse par envoi)
+- AGAP, Aix-Marseille : agap.cnarela@gmail.com
+- ADLAP, Amiens : adlap.cnarela@gmail.com
+- ARELAB, Besançon : arelab.asso25@gmail.com
+- ARELABOR, Bordeaux : arelabordeaux@gmail.com
+- ARELACler, Clermont-Ferrand : arelacler@gmail.com
+- ARDELAC, Créteil : ardelac.cnarela@gmail.com
+- ARELAD, Dijon : presidence.arelad@gmail.com
+- ARELAG, Grenoble : arelag38@gmail.com
+- APLAAL, Lille : aplaal5962@gmail.com
+- ARELALim, Limoges : arelalim.limousin@gmail.com
+- ARELAL, Lyon : secretaire@arelal.fr
+- APLG, Nantes : aplg1cnarela@gmail.com
+- ARELAN, Nice : arelanice@gmail.com
+- ArelaOT, Orléans-Tours : arela.orleanstours@gmail.com (adresse incohérente sur la page, à vérifier)
+- APCELA, Poitiers : apcela.poitiers@gmail.com
+- ARELA Bretagne, Rennes : presidence.arela.bretagne@gmail.com
+- GELAHN, Rouen : gelahn276@gmail.com
+- ARELAS, Strasbourg : arelas.cnarela@gmail.com
+- APGLAV, Versailles : apglav.cnarela@gmail.com
+- Montpellier et Nancy : seulement des adresses personnelles sur la page, non retenues.
+
+### Forums et groupes (compte de Cédric nécessaire)
+- Neoprofs : https://www.neoprofs.org (section Lettres classiques), inscription requise.
+- Groupes Facebook de professeurs : demander l'accord de l'administrateur avant de poster.
